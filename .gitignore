@@ -5,3 +5,4 @@ build/
 *.jks
 *.keystore
 !downloads/DotKey.apk
+!downloads/DotCall.apk

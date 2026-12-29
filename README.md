@@ -1,5 +1,13 @@
 # Dot Key for Android 9 and later
 
+## Dot Call 2.0 · optional companion
+
+[Download installer ZIP](https://raw.githubusercontent.com/reallaborious/DotKey/main/downloads/DotCall-install.zip) · [Direct APK](https://raw.githubusercontent.com/reallaborious/DotKey/main/downloads/DotCall.apk) · [Setup and source](DotCall/) · [Standalone source ZIP](https://raw.githubusercontent.com/reallaborious/DotKey/main/downloads/DotCall-source.zip)
+
+Open the ZIP in Samsung My Files, extract it, and tap DotCall.apk. Keep the original Dot Key for silent launches. Dot Call uses optional Accessibility access to try one tap on the phone icon when your chosen Dot name matches. This grants broad screen access and can activate ChatGPT’s microphone when launched. Automatic calling still needs phone testing. The companion workflow under DotCall/.github is inactive in this repository. The root workflow builds Dot Key only.
+
+## Dot Key 1.0 · open without calling
+
 **[Download Dot Key 1.0 test APK](https://raw.githubusercontent.com/reallaborious/DotKey/main/downloads/DotKey.apk)** · [SHA-256](downloads/SHA256SUMS)
 
 A personal test launcher for the Samsung Galaxy XCover 4 SM-G390F. No permissions, account data, private APIs, background services or accessibility controls. Requires the [official ChatGPT app](https://play.google.com/store/apps/details?id=com.openai.chatgpt) installed in the same Android profile, signed into the correct account with Dot available.

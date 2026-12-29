@@ -1,0 +1,3 @@
+<resources>
+<string name="disclosure">After launching Dot Call, check the ChatGPT header for your chosen Dot name for up to 8 seconds and press its call button once if recognized. This can activate the microphone through ChatGPT. Android grants broad screen access. No screen content is saved or sent by Dot Call. Disable here to stop automatic taps.</string>
+</resources>
