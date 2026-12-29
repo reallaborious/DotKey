@@ -1,0 +1,25 @@
+name: Dot Key APK
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    container: debian:trixie
+    steps:
+      - name: Install Debian tools
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends git ca-certificates zip openjdk-21-jre-headless aapt android-framework-res apksigner libsmali-java
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: bash build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DotKey-test
+          path: build/DotKey.apk
+          if-no-files-found: error
+          retention-days: 7
