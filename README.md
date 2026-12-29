@@ -34,6 +34,8 @@ To undo, restore the prior key mapping and uninstall Dot Key. ChatGPT and its da
 
 ## Local build
 
+[Verified certificate fingerprints and optional permanent local signing](SIGNING.md)
+
 On Debian 13 (trixie), install zip openjdk-21-jre-headless aapt android-framework-res apksigner libsmali-java with apt. Run bash build.sh from the project root. The only activity is written directly in smali. The script assembles Dalvik bytecode, packages resources and signs build/DotKey.apk with a fresh disposable test key. Uninstall an older Dot Key before installing another build because the signature changes. No signing key is distributed.
 
 Run bash test.sh to repeat the API 28 signature, manifest, launcher and disassembled code checks. These static tests cannot establish what ChatGPT displays. No live Android test was possible in the build environment.
