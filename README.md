@@ -1,10 +1,8 @@
 # Dot Key for Android 9 and later
 
-## Dot Call 2.0 · optional companion
+**Recommended on Galaxy XCover 4** — Keep Dot Key 1.0 assigned to the XCover key. Press the key to open your Dot, then tap the phone button in ChatGPT to start a call. The original launcher has no Accessibility service.
 
-[Download installer ZIP](https://raw.githubusercontent.com/reallaborious/DotKey/main/downloads/DotCall-install.zip) · [Direct APK](https://raw.githubusercontent.com/reallaborious/DotKey/main/downloads/DotCall.apk) · [Setup and source](DotCall/) · [Standalone source ZIP](https://raw.githubusercontent.com/reallaborious/DotKey/main/downloads/DotCall-source.zip)
-
-Open the ZIP in Samsung My Files, extract it, and tap DotCall.apk. Keep the original Dot Key for silent launches. Dot Call uses optional Accessibility access to try one tap on the phone icon when your chosen Dot name matches. This grants broad screen access and can activate ChatGPT’s microphone when launched. Automatic calling still needs phone testing. The companion workflow under DotCall/.github is inactive in this repository. The root workflow builds Dot Key only.
+**Dot Call 2.0 is on hold.** Play Protect blocked installation on Android 9. Keep protection enabled and leave the companion blocked. [Compatibility notes and developer review options](DotCall/README.md).
 
 ## Dot Key 1.0 · open without calling
 

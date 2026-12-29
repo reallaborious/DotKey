@@ -1,15 +1,20 @@
-# Dot Call 2.0 · experimental companion to Dot Key
+# Dot Call 2.0 · on hold
 
-Android 9 or later. Installs as local.vlad.dotcall beside Dot Key. Keep the old launcher for opening your Dot silently. Only the earlier launch into Dot has been confirmed by the XCover 4 owner. Automatic calling still needs a phone test.
+> **Installation blocked on Android 9.** Google Play Protect blocked Dot Call 2.0 on the Galaxy XCover 4. Keep Play Protect enabled and leave this installer blocked. The archived APK and ZIP contain the same app. No replacement installer is needed.
 
-## Setup on Samsung Galaxy XCover 4
+## Calling with the original Dot Key
 
-1. In the official ChatGPT app, open your personal Dot. Note its exact visible header name. Try the phone icon manually in a private place. Review ChatGPT’s microphone prompt yourself, then end the call. If manual calls are unavailable, this app cannot enable them.
-2. Open DotCall.apk in My Files. If needed, allow installs from that source temporarily, then disable that setting again. Keep Play Protect on.
-3. Launch **Dot Call**, enter the unique visible name, then choose **Save name and open Accessibility**. In Settings → Accessibility → Installed services (or Installed apps), read the warning and enable **Dot Call** only if comfortable. If you decline, use **Open Dot without calling** or your original Dot Key.
-4. Return Home and tap Dot Call once with the phone unlocked in portrait. Wait up to eight seconds. Check that your own Dot appears and the call actually starts. Complete any ChatGPT prompts manually. End the call in ChatGPT. Repeat from another chat and after removing ChatGPT from Recents.
-5. If successful, choose Settings → Advanced features → XCover key → long press → **Dot Call**. Test the physical key again. You can keep Dot Key on short press. Avoid accidental launches.
-6. To stop automation, disable Dot Call in Accessibility. To edit the name, launch it with the service disabled. To remove it, restore the prior key assignment and uninstall Dot Call.
+1. Keep the existing Dot Key 1.0 installed. In Samsung Settings → Advanced features → XCover key, assign your preferred press to **Dot Key**.
+2. Unlock the phone, press the key and confirm your personal Dot appears. The XCover 4 owner verified the conversation opens. If the link ever stops working, select Dot in the official ChatGPT app.
+3. Tap the **phone button** inside the Dot conversation and handle any microphone prompt yourself. [OpenAI’s guide](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) describes this step. The Dot texting number cannot receive voice calls.
+
+No public Android intent or supported shortcut for immediately starting this personal Dot call was verified. The original launcher requires no Accessibility service. Its link opens the conversation, and ChatGPT controls the call.
+
+## Why the companion is blocked
+
+Dot Call 2.0 declares an Accessibility service to attempt a tap. The reported warning matches [Google’s guidance on sensitive access and internet downloads](https://developers.google.com/android/play-protect/warning-dev-guidance). Only Google can confirm the individual classification. The device blocked installation before any live call test. The service was tested with simulated screens only.
+
+For developer review, follow the guidance above and use Google's appeal option if the classification appears incorrect after checking the policies. Include the warning screenshot with personal details removed, version 2.0, package `local.vlad.dotcall`, and APK SHA-256 `ad3d48126df419b4adf6a146ed45cba93c23da05dcc6f571b385e61b4386903b`. Explain the service and its activation clearly. No appeal has been submitted.
 
 ## Safety and limitations
 
@@ -19,10 +24,10 @@ The app sends the same package-restricted https://chatgpt.com/dots link as Dot K
 
 [OpenAI’s mobile guide](https://developers.openai.com/training/walkthroughs/dots/reach-your-dot) describes the phone button. No documented direct Android Dot call intent was identified. [Talk to Dot](https://github.com/looizao/talk-to-dot) targets navigation. The [Android link example](https://zenn.dev/0kdynnkw/articles/aa4e259e740ace?locale=en) opens Dot. This experimental UI action can break after ChatGPT updates.
 
-## Build and verify
+## Archived build and verification notes
 
 On Debian 13 install python3 curl unzip zip ca-certificates openjdk-21-jdk-headless aapt android-framework-res apksigner libsmali-java. Run bash build.sh from the root. It fetches the pinned Android 28 platform and R8, verifies checksums, compiles Java, runs tests, and creates build/DotCall.apk with a disposable test key. Rebuilds require uninstalling the previous Dot Call test package. No private keys are shipped.
 
-The JVM tests run the actual configured Launch.onCreate and CallService with minimal simulated Android classes. They check link routing, English and Russian buttons, wrong name, other package, body button, end-call button, lock and fallback. GateTest separately covers ambiguity, stability, timeout and one-shot behavior. Tests never initiate a real call. Run bash test.sh to repeat APK checks. With one authorized unlocked phone, after setup, bash phone-test.sh invokes the launcher and **may start a live call**. Check it visually. Physical key behavior requires the actual key test.
+The JVM tests run the actual configured Launch.onCreate and CallService with minimal simulated Android classes. They check link routing, English and Russian buttons, wrong name, other package, body button, end-call button, lock and fallback. GateTest separately covers ambiguity, stability, timeout and one-shot behavior. Tests never initiate a real call. Run bash test.sh to repeat APK checks. Live launch testing is on hold.
 
 The included GitHub workflow is manual only and uploads a test artifact for seven days. No push trigger, store deployment or release. To opt in later, add push with branches [main] alongside workflow_dispatch under on. Keep it manual to avoid automatic CI usage.
